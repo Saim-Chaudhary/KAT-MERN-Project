@@ -28,7 +28,20 @@ const packageSchema = new mongoose.Schema({
 
   cancellationPolicy: String,
 
-  isActive: { type: Boolean, default: true }
+  isActive: { type: Boolean, default: true },
+
+  // optional geolocation for map searches
+  location: {
+    type: {
+      type: String,
+      enum: ['Point'],
+      default: 'Point'
+    },
+    coordinates: {
+      type: [Number], // [lng, lat]
+      index: '2dsphere'
+    }
+  }
 
 }, { timestamps: true });
 

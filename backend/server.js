@@ -101,6 +101,16 @@ app.use('/api/v1/guides', require('./routes/guideRoutes'));
 app.use('/api/v1/payments', require('./routes/paymentRoutes'));
 app.use('/api/v1/upload', require('./routes/uploadRoutes'));
 app.use('/api/v1/analytics', require('./routes/analyticsRoutes'));
+app.use('/api/v1/contacts', require('./routes/contactRoutes'));
+app.use('/api/v1/custom-requests', require('./routes/customRequestRoutes'));
+app.use('/api/v1/documents', require('./routes/documentRoutes'));
+app.use('/api/v1/document-types', require('./routes/documentTypeRoutes'));
+app.use('/api/v1/expenses', require('./routes/expenseRoutes'));
+app.use('/api/v1/expense-categories', require('./routes/expenseCategoryRoutes'));
+app.use('/api/v1/passengers', require('./routes/passengerRoutes'));
+app.use('/api/v1/services', require('./routes/serviceRoutes'));
+app.use('/api/v1/seasonal-prices', require('./routes/seasonalPriceRoutes'));
+app.use('/api/v1/testimonials', require('./routes/testimonialRoutes'));
 
 // expose status page at /status
 app.get('/status', statusMonitor().pageRoute);
